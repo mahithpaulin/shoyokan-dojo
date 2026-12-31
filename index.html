@@ -1,0 +1,1115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shōyōkan Dōjō — Traditional Shōtōkan-Ryū Karate, Kyoto</title>
+  <meta
+    name="description"
+    content="Traditional Shōtōkan-Ryū karate practiced barefoot on cedar floors since 1974. Morning and evening keiko in Nakagyo-ku, Kyoto. Small classes capped at 18 practitioners."
+  />
+  <meta property="og:title" content="Shōyōkan Dōjō — Traditional Karate, Kyoto" />
+  <meta
+    property="og:description"
+    content="Empty hand, quiet floor. Traditional Shōtōkan-Ryū kihon, kata, kumite, and kobudō practiced in Nakagyo-ku, Kyoto since 1974."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/hero-dojo.jpg" />
+  <meta name="theme-color" content="#141311" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&family=Shippori+Mincho:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="scroll-rule" aria-hidden="true">
+    <div class="scroll-rule__fill" id="scrollProgress"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="site-header__inner">
+      <a class="brand" href="#top" aria-label="Shōyōkan Dōjō Home">
+        <span class="hanko hanko--sm hanko--solid" aria-hidden="true">松</span>
+        <span class="brand__text">
+          <span class="brand__name">Shōyōkan</span>
+          <span class="brand__sub">Kyoto · Est. 1974</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="#spirit">Spirit</a>
+        <a href="#practice">Practice</a>
+        <a href="#kata">Kata</a>
+        <a href="#lineage">Lineage</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#visit">Visit</a>
+      </nav>
+
+      <button type="button" class="header-cta" id="headerTrialBtn" data-open-modal="true">
+        Request a Trial
+      </button>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobileDrawer"
+      >
+        <span class="nav-toggle__line"></span>
+        <span class="nav-toggle__line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__top">
+      <span class="brand">
+        <span class="hanko hanko--sm hanko--solid" aria-hidden="true">松</span>
+        <span class="brand__text">
+          <span class="brand__name">Shōyōkan</span>
+          <span class="brand__sub">松陽館道場</span>
+        </span>
+      </span>
+      <button type="button" class="mobile-drawer__close" id="mobileClose">Close [Esc]</button>
+    </div>
+
+    <nav class="mobile-drawer__links" aria-label="Mobile navigation">
+      <a href="#spirit">Spirit <span>01</span></a>
+      <a href="#practice">Practice <span>02</span></a>
+      <a href="#kata">Kata Archive <span>03</span></a>
+      <a href="#lineage">Lineage <span>04</span></a>
+      <a href="#schedule">Keiko Schedule <span>05</span></a>
+      <a href="#precepts">Dōjō Kun <span>06</span></a>
+      <a href="#visit">Membership &amp; Visit <span>07</span></a>
+    </nav>
+
+    <div class="mobile-drawer__foot">
+      <p style="margin:0;">184 Teramachi-dōri, Nakagyo-ku, Kyoto · 6 min from Karasuma Oike</p>
+      <button type="button" class="btn btn--light" data-open-modal="true">
+        Request a Trial Session
+      </button>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top" aria-label="Shōyōkan Dōjō introduction">
+      <div class="hero__media">
+        <picture>
+          <source srcset="assets/hero-dojo.webp" type="image/webp" />
+          <img
+            src="assets/hero-dojo.jpg"
+            alt="Senior karate practitioner adjusting a frayed black belt inside the sunlit hinoki cedar hall of Shōyōkan Dōjō at dawn"
+            class="hero__img"
+            id="heroImg"
+            width="1344"
+            height="756"
+            fetchpriority="high"
+          />
+        </picture>
+      </div>
+      <div class="hero__scrim" aria-hidden="true"></div>
+
+      <p class="hero__vertical-calligraphy" aria-hidden="true">松陽館道場</p>
+
+      <div class="hero__content">
+        <div class="hero__copy">
+          <p class="hero__kicker">Shōtōkan-Ryū Karate · Nakagyo-ku, Kyoto</p>
+          <h1 class="hero__title">Empty hand,<br />quiet floor.</h1>
+          <p class="hero__lead">
+            A working traditional dōjō practicing barefoot on aged hinoki cedar since 1974.
+            No loud mirrors, no belt contracts, no trophies on the wall — only honest repetition,
+            steady breath, and clear instruction.
+          </p>
+          <div class="hero__actions">
+            <button type="button" class="btn btn--light" data-open-modal="true">
+              Attend a morning session
+            </button>
+            <a href="#schedule" class="text-link">View weekly schedule →</a>
+          </div>
+        </div>
+
+        <div class="hero__ledger" aria-label="Dojo quick facts">
+          <div class="hero__ledger-item">
+            <span class="hero__ledger-label">Kyoto Time · JST</span>
+            <span class="hero__ledger-value mono" id="kyotoClock">06:30 JST</span>
+          </div>
+          <div class="hero__ledger-item">
+            <span class="hero__ledger-label">Floor Status</span>
+            <span class="hero__ledger-value" id="floorStatus">Next keiko · 06:30 Dawn Practice</span>
+          </div>
+          <div class="hero__ledger-item">
+            <span class="hero__ledger-label">Class Size</span>
+            <span class="hero__ledger-value">Capped at 18 students</span>
+          </div>
+          <div class="hero__ledger-item">
+            <span class="hero__ledger-label">Address</span>
+            <span class="hero__ledger-value">Teramachi-dōri, Nakagyo-ku</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 Spirit & Philosophy -->
+    <section class="section" id="spirit">
+      <div class="container">
+        <div class="spirit-grid">
+          <aside class="spirit-aside reveal">
+            <span class="spirit-aside__index">01</span>
+            <span class="spirit-aside__vertical" aria-hidden="true">精神</span>
+            <span class="hanko" aria-hidden="true">陽</span>
+          </aside>
+
+          <div class="spirit-body reveal">
+            <h2>Most people leave karate after a year because they were promised shortcuts.</h2>
+            <div class="editorial-columns">
+              <p>
+                Real practice is quieter than movies suggest. On Tuesday mornings at half past six,
+                before the city buses begin running along Karasuma-dōri, we sweep the cedar planks
+                with damp cloths, bow to the wooden shōmen, and spend thirty unbroken minutes on a
+                single front stance and reverse punch.
+              </p>
+              <p>
+                Belts at Shōyōkan do not arrive on a subscription calendar. A cotton obi turns soft
+                and frays at the knot over years of honest sweat. We keep every cohort small — never
+                more than eighteen barefoot practitioners on the timber — so the senior instructor
+                can hear your exhale from across the room.
+              </p>
+            </div>
+
+            <div class="dojo-metrics">
+              <div>
+                <div class="dojo-metrics__num">52</div>
+                <div class="dojo-metrics__label">Years on the same Nakagyo-ku cedar floor</div>
+              </div>
+              <div>
+                <div class="dojo-metrics__num">18</div>
+                <div class="dojo-metrics__label">Strict practitioner limit per keiko session</div>
+              </div>
+              <div>
+                <div class="dojo-metrics__num">3–5 yr</div>
+                <div class="dojo-metrics__label">Honest timeline to sit for shōdan examination</div>
+              </div>
+            </div>
+          </div>
+
+          <figure class="figure-plate spirit-figure reveal">
+            <div class="figure-plate__frame">
+              <picture>
+                <source srcset="assets/makiwara.webp" type="image/webp" />
+                <img
+                  src="assets/makiwara.jpg"
+                  alt="Weathered fist pressing steadily against a straw-rope-wrapped wooden makiwara post beside a sunlit window"
+                  width="864"
+                  height="1152"
+                  decoding="async"
+                />
+              </picture>
+            </div>
+            <figcaption>
+              <span>FIG. 01 — Makiwara conditioning, west post</span>
+              <span>06:45 JST</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 The Floor / Four Pillars -->
+    <section class="section section--alt" id="practice">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="section-rail">
+              <span>02</span>
+              <span class="section-rail__rule"></span>
+              <span class="section-rail__jp">稽古 — The Practice</span>
+            </div>
+            <h2>Four pillars studied<br />without hurry.</h2>
+          </div>
+          <p class="section-head__note">
+            Every practitioner walks the same sequence whether stepping onto the wood for the first
+            week or the fortieth year. Click any pillar to read how sessions are structured.
+          </p>
+        </div>
+
+        <div class="practice-layout">
+          <div class="practice-ledger reveal" id="practiceLedger">
+            <article class="practice-row is-open">
+              <button
+                type="button"
+                class="practice-row__trigger"
+                aria-expanded="true"
+                aria-controls="pillar-kihon"
+              >
+                <span class="practice-row__num">01</span>
+                <span>
+                  <span class="practice-row__title">Kihon</span>
+                  <span class="practice-row__subtitle">Root, posture &amp; linear alignment</span>
+                </span>
+                <span class="practice-row__jp" lang="ja">基本</span>
+                <span class="practice-row__icon" aria-hidden="true"></span>
+              </button>
+              <div class="practice-row__panel" id="pillar-kihon">
+                <div class="practice-row__inner">
+                  <div class="practice-row__content">
+                    <p>
+                      Foundation drills strip away extra motion. Stances are built from the arches of
+                      the feet upward so torque transfers cleanly through the hips rather than
+                      straining the knees or lower back. Every class opens with fifteen to twenty-five
+                      minutes of deliberate kihon before faster combinations begin.
+                    </p>
+                    <div class="practice-meta">
+                      <span><strong>Attire</strong> Heavyweight white dogi</span>
+                      <span><strong>Cadence</strong> Every keiko</span>
+                      <span><strong>Focus</strong> Hip connection &amp; breath</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="practice-row">
+              <button
+                type="button"
+                class="practice-row__trigger"
+                aria-expanded="false"
+                aria-controls="pillar-kata"
+              >
+                <span class="practice-row__num">02</span>
+                <span>
+                  <span class="practice-row__title">Kata</span>
+                  <span class="practice-row__subtitle">Living forms preserved from Okinawa</span>
+                </span>
+                <span class="practice-row__jp" lang="ja">型</span>
+                <span class="practice-row__icon" aria-hidden="true"></span>
+              </button>
+              <div class="practice-row__panel" id="pillar-kata">
+                <div class="practice-row__inner">
+                  <div class="practice-row__content">
+                    <p>
+                      Rather than memorizing choreography for tournament applause, kata is studied
+                      as a dense technical notebook. Each line pairs compression with release,
+                      teaching distance, off-angle balance, and calm peripheral awareness under
+                      fatigue. Close-range bunkai partner tests follow solo rounds.
+                    </p>
+                    <div class="practice-meta">
+                      <span><strong>Core canon</strong> 26 classical forms</span>
+                      <span><strong>Cadence</strong> Mon · Wed · Fri</span>
+                      <span><strong>Focus</strong> Timing &amp; bunkai</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="practice-row">
+              <button
+                type="button"
+                class="practice-row__trigger"
+                aria-expanded="false"
+                aria-controls="pillar-kumite"
+              >
+                <span class="practice-row__num">03</span>
+                <span>
+                  <span class="practice-row__title">Kumite</span>
+                  <span class="practice-row__subtitle">Measured exchange &amp; composure</span>
+                </span>
+                <span class="practice-row__jp" lang="ja">組手</span>
+                <span class="practice-row__icon" aria-hidden="true"></span>
+              </button>
+              <div class="practice-row__panel" id="pillar-kumite">
+                <div class="practice-row__inner">
+                  <div class="practice-row__content">
+                    <p>
+                      Beginners start strictly with structured five-step and one-step exchanges so
+                      control comes before speed. Senior ranks progress into jiyū ippon and
+                      non-sport free sparring built around crisp distance judgment, restraint, and
+                      mutual responsibility for your partner’s safety.
+                    </p>
+                    <div class="practice-meta">
+                      <span><strong>Safety</strong> Controlled contact</span>
+                      <span><strong>Cadence</strong> Tue · Thu · Sat</span>
+                      <span><strong>Focus</strong> Ma-ai &amp; zanshin</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="practice-row">
+              <button
+                type="button"
+                class="practice-row__trigger"
+                aria-expanded="false"
+                aria-controls="pillar-kobudo"
+              >
+                <span class="practice-row__num">04</span>
+                <span>
+                  <span class="practice-row__title">Kobudō</span>
+                  <span class="practice-row__subtitle">Red-oak bō staff &amp; timber balance</span>
+                </span>
+                <span class="practice-row__jp" lang="ja">古武道</span>
+                <span class="practice-row__icon" aria-hidden="true"></span>
+              </button>
+              <div class="practice-row__panel" id="pillar-kobudo">
+                <div class="practice-row__inner">
+                  <div class="practice-row__content">
+                    <p>
+                      Open to students holding 4th kyū and above. Working with a six-foot tapered
+                      oak bō amplifies every flaw in empty-hand posture — teaching whole-body
+                      leverage, grip relaxation, and quiet command of length without leaning.
+                    </p>
+                    <div class="practice-meta">
+                      <span><strong>Eligibility</strong> 4th kyū &amp; senior</span>
+                      <span><strong>Cadence</strong> Saturday 10:30</span>
+                      <span><strong>Equipment</strong> Dōjō staves provided</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="practice-visuals reveal">
+            <figure class="figure-plate">
+              <div class="figure-plate__frame">
+                <picture>
+                  <source srcset="assets/group-keiko.webp" type="image/webp" />
+                  <img
+                    src="assets/group-keiko.jpg"
+                    alt="Eight adult karate students kneeling in formal seiza posture facing sunlit shoji screens during morning practice"
+                    width="1152"
+                    height="864"
+                    decoding="async"
+                  />
+                </picture>
+              </div>
+              <figcaption>
+                <span>FIG. 02 — Morning mokuso before opening bow</span>
+                <span>06:32 JST</span>
+              </figcaption>
+            </figure>
+
+            <figure class="figure-plate practice-visuals__offset">
+              <div class="figure-plate__frame">
+                <picture>
+                  <source srcset="assets/dojo-kit.webp" type="image/webp" />
+                  <img
+                    src="assets/dojo-kit.jpg"
+                    alt="Folded heavyweight unbleached cotton dogi, frayed black obi belt, oak bo staff, and stoneware teacup of roasted bancha tea on dark cedar boards"
+                    width="1152"
+                    height="864"
+                    decoding="async"
+                  />
+                </picture>
+              </div>
+              <figcaption>
+                <span>FIG. 03 — Post-keiko dogi, worn obi &amp; roasted bancha</span>
+                <span>East Alcove</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 Dark Sumi Band: Kata Monograph Archive -->
+    <section class="section section--dark" id="kata">
+      <div class="container">
+        <div class="section-head section-head--dark reveal">
+          <div>
+            <div class="section-rail section-rail--dark">
+              <span>03</span>
+              <span class="section-rail__rule"></span>
+              <span class="section-rail__jp">型記録 — Kata Archive</span>
+            </div>
+            <h2>The forms kept on<br />this floor.</h2>
+          </div>
+          <p class="section-head__note">
+            Selected syllabus notes from our standing curriculum. Select any form below to inspect
+            movement count, root lineage, rank expectation, and floor coaching cues.
+          </p>
+        </div>
+
+        <figure class="figure-plate figure-plate--dark kata-hero-plate reveal">
+          <div class="figure-plate__frame">
+            <picture>
+              <source srcset="assets/kata-bw.webp" type="image/webp" />
+              <img
+                src="assets/kata-bw.jpg"
+                alt="Monochrome photograph of a senior karate sensei executing a crisp straight punch in side-raking afternoon window light"
+                width="1344"
+                height="756"
+                decoding="async"
+              />
+            </picture>
+          </div>
+          <figcaption>
+            <span>FIG. 04 — Afternoon Bassai Dai study, north cedar gallery</span>
+            <span>Ilford HP5 · 35mm</span>
+          </figcaption>
+        </figure>
+
+        <div class="kata-archive reveal">
+          <div class="kata-index" role="tablist" aria-label="Select a classical kata">
+            <div class="kata-index__label">Syllabus Index (07 Selected)</div>
+            <button type="button" class="kata-tab is-active" role="tab" aria-selected="true" data-kata="heian">
+              <span class="kata-tab__name">Heian Shodan</span>
+              <span class="kata-tab__jp" lang="ja">平安初段</span>
+            </button>
+            <button type="button" class="kata-tab" role="tab" aria-selected="false" data-kata="tekki">
+              <span class="kata-tab__name">Tekki Shodan</span>
+              <span class="kata-tab__jp" lang="ja">鉄騎初段</span>
+            </button>
+            <button type="button" class="kata-tab" role="tab" aria-selected="false" data-kata="bassai">
+              <span class="kata-tab__name">Bassai Dai</span>
+              <span class="kata-tab__jp" lang="ja">披塞大</span>
+            </button>
+            <button type="button" class="kata-tab" role="tab" aria-selected="false" data-kata="kanku">
+              <span class="kata-tab__name">Kankū Dai</span>
+              <span class="kata-tab__jp" lang="ja">観空大</span>
+            </button>
+            <button type="button" class="kata-tab" role="tab" aria-selected="false" data-kata="jion">
+              <span class="kata-tab__name">Jion</span>
+              <span class="kata-tab__jp" lang="ja">慈恩</span>
+            </button>
+            <button type="button" class="kata-tab" role="tab" aria-selected="false" data-kata="hangetsu">
+              <span class="kata-tab__name">Hangetsu</span>
+              <span class="kata-tab__jp" lang="ja">半月</span>
+            </button>
+            <button type="button" class="kata-tab" role="tab" aria-selected="false" data-kata="sochin">
+              <span class="kata-tab__name">Sōchin</span>
+              <span class="kata-tab__jp" lang="ja">壯鎭</span>
+            </button>
+          </div>
+
+          <article class="kata-dossier" id="kataDossier" aria-live="polite">
+            <div class="kata-dossier__head">
+              <div>
+                <div class="kata-dossier__rank" id="kataRank">8th Kyū Foundation</div>
+                <h3 class="kata-dossier__title" id="kataTitle">Heian Shodan</h3>
+                <p class="kata-dossier__meaning" id="kataMeaning">“Peaceful Mind, First Level”</p>
+              </div>
+              <div class="kata-dossier__kanji" id="kataKanji" lang="ja" aria-hidden="true">平安初段</div>
+            </div>
+
+            <dl class="kata-specs">
+              <div>
+                <dt>Movements</dt>
+                <dd id="kataCount">21 kyodō</dd>
+              </div>
+              <div>
+                <dt>Lineage Root</dt>
+                <dd id="kataLineage">Shuri-te (Itosu)</dd>
+              </div>
+              <div>
+                <dt>Duration</dt>
+                <dd id="kataTime">~40 seconds</dd>
+              </div>
+              <div>
+                <dt>Stance Character</dt>
+                <dd id="kataStance">Zenkutsu &amp; kōkutsu</dd>
+              </div>
+            </dl>
+
+            <div class="kata-notes">
+              <div>
+                <h4 class="kata-notes__label">Instructor Notes</h4>
+                <p id="kataBody">
+                  Students often rush past Heian Shodan after passing their first grading, yet every
+                  mature mechanic lives here: shifting weight cleanly before turning the head,
+                  closing the armpit on down-blocks, and dropping the tailbone inside back-stance
+                  knife hands. We revisit it every Monday morning alongside black belts.
+                </p>
+              </div>
+              <div class="kata-cue">
+                <h4 class="kata-notes__label">Floor Cue</h4>
+                <p id="kataCue">“Arrive on the foot before the shoulder begins to speak.”</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 Lineage & Instructors -->
+    <section class="section" id="lineage">
+      <div class="container">
+        <div class="lineage-grid">
+          <figure class="figure-plate reveal">
+            <div class="figure-plate__frame">
+              <picture>
+                <source srcset="assets/sensei-takahashi.webp" type="image/webp" />
+                <img
+                  src="assets/sensei-takahashi.jpg"
+                  alt="Portrait of Shihan Kenji Takahashi seated calmly on the worn cedar veranda overlooking a Kyoto moss garden"
+                  width="864"
+                  height="1152"
+                  decoding="async"
+                />
+              </picture>
+            </div>
+            <figcaption>
+              <span>FIG. 05 — Shihan Kenji Takahashi on the south engawa</span>
+              <span>Nakagyo-ku, 2026</span>
+            </figcaption>
+          </figure>
+
+          <div class="lineage-bio reveal">
+            <div class="section-rail">
+              <span>04</span>
+              <span class="section-rail__rule"></span>
+              <span class="section-rail__jp">系譜 — Teaching Floor</span>
+            </div>
+            <h2>Kenji Takahashi</h2>
+            <p class="lineage-bio__jp" lang="ja">高橋 健司 · 八段 · Chief Instructor</p>
+
+            <p class="lineage-bio__lead">
+              “A good dōjō should leave your knees stronger at seventy than they were at thirty.”
+            </p>
+            <p>
+              Takahashi began training in 1974 under the late Seiji Morimoto at a municipal hall in
+              Fushimi, later spending six winters studying older Okinawan kata mechanics in Naha
+              before spending twelve years coaching university clubs in Osaka. In 1998 he assumed
+              stewardship of Shōyōkan, replacing padded tournament mats with restored Japanese
+              hinoki planks.
+            </p>
+            <p>
+              His teaching is famously unhurried and plainspoken. Rather than lecturing on
+              mysticism, he spends class time checking heel placement, scapular relaxation, and how
+              a technique holds up when your heart rate climbs or your breath shortens.
+            </p>
+
+            <blockquote class="lineage-quote">
+              <p>
+                “Speed hides mistakes. Slow down until the floorboards stop creaking under your
+                shift, then bring the snap back.”
+              </p>
+              <cite>Morning Practice Note · Autumn 2024</cite>
+            </blockquote>
+          </div>
+        </div>
+
+        <div class="instructors-block reveal">
+          <h3 class="instructors-block__title">Resident Instructors &amp; Shidōin</h3>
+
+          <div class="instructor-row">
+            <div class="instructor-row__name">Aoi Nakamura <span lang="ja">中村 葵</span></div>
+            <div class="instructor-row__rank">5th Dan · Shidōin</div>
+            <div class="instructor-row__years">22 yrs on floor</div>
+            <div class="instructor-row__focus">Lead instructor for Kata study, bunkai, and women’s foundations.</div>
+          </div>
+
+          <div class="instructor-row">
+            <div class="instructor-row__name">Takeshi Morita <span lang="ja">森田 武志</span></div>
+            <div class="instructor-row__rank">4th Dan · Shidōin</div>
+            <div class="instructor-row__years">19 yrs on floor</div>
+            <div class="instructor-row__focus">Evening kumite timing, breath pacing, and Saturday oak-bō kobudō.</div>
+          </div>
+
+          <div class="instructor-row">
+            <div class="instructor-row__name">Hana Kobayashi <span lang="ja">小林 花</span></div>
+            <div class="instructor-row__rank">3rd Dan · Senpai</div>
+            <div class="instructor-row__years">12 yrs on floor</div>
+            <div class="instructor-row__focus">Youth division (ages 7–15) etiquette, posture, and coordination.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 Weekly Keiko Schedule -->
+    <section class="section section--alt" id="schedule">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="section-rail">
+              <span>05</span>
+              <span class="section-rail__rule"></span>
+              <span class="section-rail__jp">時間割 — Weekly Keiko</span>
+            </div>
+            <h2>The weekly floor<br />timetable.</h2>
+          </div>
+          <p class="section-head__note">
+            Doors unlock fifteen minutes prior to each session for floor sweeping and quiet warming.
+            Filter by discipline or click any row to request a trial visit.
+          </p>
+        </div>
+
+        <div class="schedule-controls reveal">
+          <div class="filter-tabs" role="tablist" aria-label="Filter schedule by class type">
+            <button type="button" class="filter-tab is-active" data-filter="all">All Sessions</button>
+            <button type="button" class="filter-tab" data-filter="morning">Morning</button>
+            <button type="button" class="filter-tab" data-filter="foundations">Foundations</button>
+            <button type="button" class="filter-tab" data-filter="kata">Kata</button>
+            <button type="button" class="filter-tab" data-filter="kumite">Kumite</button>
+            <button type="button" class="filter-tab" data-filter="weapons">Kobudō</button>
+            <button type="button" class="filter-tab" data-filter="youth">Youth</button>
+          </div>
+          <div class="schedule-status" id="scheduleCount">Showing 9 weekly sessions</div>
+        </div>
+
+        <div class="reveal">
+          <table class="timetable" aria-label="Weekly karate training schedule">
+            <thead>
+              <tr>
+                <th>Day</th>
+                <th>Time (JST)</th>
+                <th>Session</th>
+                <th>Level</th>
+                <th>Cap</th>
+                <th style="text-align:right;">Visit</th>
+              </tr>
+            </thead>
+            <tbody id="scheduleBody">
+              <tr data-tags="morning foundations kata">
+                <td class="tt-day">MON</td>
+                <td class="tt-time">06:30 – 07:45</td>
+                <td class="tt-session">Dawn Kihon &amp; Heian<small>Led by Shihan Takahashi</small></td>
+                <td class="tt-level">All ranks</td>
+                <td class="tt-cap">18 max</td>
+                <td class="tt-action"><button type="button" class="tt-book" data-session="Monday 06:30 — Dawn Kihon &amp; Heian">Reserve</button></td>
+              </tr>
+              <tr data-tags="foundations">
+                <td class="tt-day">MON</td>
+                <td class="tt-time">18:30 – 19:45</td>
+                <td class="tt-session">Adult Foundations<small>Led by Aoi Nakamura</small></td>
+                <td class="tt-level">White – Green</td>
+                <td class="tt-cap">16 max</td>
+                <td class="tt-action"><button type="button" class="tt-book" data-session="Monday 18:30 — Adult Foundations">Reserve</button></td>
+              </tr>
+              <tr data-tags="youth">
+                <td class="tt-day">TUE</td>
+                <td class="tt-time">16:45 – 17:45</td>
+                <td class="tt-session">Youth Division (7–15)<small>Led by Hana Kobayashi</small></td>
+                <td class="tt-level">Ages 7–15</td>
+                <td class="tt-cap">14 max</td>
+                <td class="tt-action"><button type="button" class="tt-book" data-session="Tuesday 16:45 — Youth Division">Reserve</button></td>
+              </tr>
+              <tr data-tags="kumite">
+                <td class="tt-day">TUE</td>
+                <td class="tt-time">19:00 – 20:30</td>
+                <td class="tt-session">Kumite &amp; Ma-ai Timing<small>Led by Takeshi Morita</small></td>
+                <td class="tt-level">6th Kyū &amp; up</td>
+                <td class="tt-cap">16 max</td>
+                <td class="tt-action"><button type="button" class="tt-book" data-session="Tuesday 19:00 — Kumite &amp; Ma-ai Timing">Reserve</button></td>
+              </tr>
+              <tr data-tags="morning kata">
+                <td class="tt-day">WED</td>
+                <td class="tt-time">06:30 – 07:45</td>
+                <td class="tt-session">Dawn Classical Kata<small>Led by Shihan Takahashi</small></td>
+                <td class="tt-level">All ranks</td>
+                <td class="tt-cap">18 max</td>
+                <td class="tt-action"><button type="button" class="tt-book" data-session="Wednesday 06:30 — Dawn Classical Kata">Reserve</button></td>
+              </tr>
+              <tr data-tags="youth">
+                <td class="tt-day">THU</td>
+                <td class="tt-time">16:45 – 17:45</td>
+                <td class="tt-session">Youth Division (7–15)<small>Led by Hana Kobayashi</small></td>
+                <td class="tt-level">Ages 7–15</td>
+                <td class="tt-cap">14 max</td>
+                <td class="tt-action"><button type="button" class="tt-book" data-session="Thursday 16:45 — Youth Division">Reserve</button></td>
+              </tr>
+              <tr data-tags="kumite kata">
+                <td class="tt-day">THU</td>
+                <td class="tt-time">19:00 – 20:30</td>
+                <td class="tt-session">Bunkai &amp; Partner Exchange<small>Led by Aoi Nakamura</small></td>
+                <td class="tt-level">All adult ranks</td>
+                <td class="tt-cap">18 max</td>
+                <td class="tt-action"><button type="button" class="tt-book" data-session="Thursday 19:00 — Bunkai &amp; Partner Exchange">Reserve</button></td>
+              </tr>
+              <tr data-tags="morning foundations kata">
+                <td class="tt-day">FRI</td>
+                <td class="tt-time">06:30 – 07:45</td>
+                <td class="tt-session">Dawn Breath &amp; Open Review<small>Led by Shihan Takahashi</small></td>
+                <td class="tt-level">All ranks</td>
+                <td class="tt-cap">18 max</td>
+                <td class="tt-action"><button type="button" class="tt-book" data-session="Friday 06:30 — Dawn Breath &amp; Open Review">Reserve</button></td>
+              </tr>
+              <tr data-tags="weapons kata">
+                <td class="tt-day">SAT</td>
+                <td class="tt-time">10:30 – 12:00</td>
+                <td class="tt-session">Kobudō &amp; Senior Kata<small>Led by Takeshi Morita</small></td>
+                <td class="tt-level">4th Kyū &amp; up</td>
+                <td class="tt-cap">12 max</td>
+                <td class="tt-action"><button type="button" class="tt-book" data-session="Saturday 10:30 — Kobudō &amp; Senior Kata">Reserve</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="schedule-foot">
+          <span>Sundays are reserved for floor maintenance, private study, and quarterly dan exams.</span>
+          <span>First observation or trial keiko is always free by prior notice.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 Dojo Kun -->
+    <section class="section" id="precepts">
+      <div class="container">
+        <div class="kun-frame reveal">
+          <div class="kun-header">
+            <div>
+              <div class="section-rail">
+                <span>06</span>
+                <span class="section-rail__rule"></span>
+                <span class="section-rail__jp">道場訓 — Five Precepts</span>
+              </div>
+              <h2>Recited at the close<br />of every practice.</h2>
+            </div>
+
+            <div class="kun-mode" role="group" aria-label="Dojo Kun display mode">
+              <button type="button" class="is-active" id="kunBtnMinimal">Precepts</button>
+              <button type="button" id="kunBtnNotes">With Study Notes</button>
+            </div>
+          </div>
+
+          <ol class="kun-list" id="kunList">
+            <li class="kun-item">
+              <span class="kun-item__jp-prefix" lang="ja">一、</span>
+              <div>
+                <span class="kun-item__kanji" lang="ja">人格完成に努むること</span>
+                <span class="kun-item__romaji">Hitotsu, jinkaku kansei ni tsutomuru koto.</span>
+              </div>
+              <div class="kun-item__english-col">
+                <p class="kun-item__en">Seek perfection of character.</p>
+                <p class="kun-item__note">
+                  Each precept begins with “one” (hitotsu) rather than ranking them 1 through 5 —
+                  none stands above the rest. Character shows in how you sweep the floor when no one
+                  is watching, and how calmly you leave the mat after a poor round.
+                </p>
+              </div>
+            </li>
+
+            <li class="kun-item">
+              <span class="kun-item__jp-prefix" lang="ja">一、</span>
+              <div>
+                <span class="kun-item__kanji" lang="ja">誠の道を守ること</span>
+                <span class="kun-item__romaji">Hitotsu, makoto no michi wo mamoru koto.</span>
+              </div>
+              <div class="kun-item__english-col">
+                <p class="kun-item__en">Be faithful.</p>
+                <p class="kun-item__note">
+                  Faithful to your training partners, your word, and honest self-appraisal. When a
+                  block fails in practice, acknowledge it cleanly rather than making excuses.
+                </p>
+              </div>
+            </li>
+
+            <li class="kun-item">
+              <span class="kun-item__jp-prefix" lang="ja">一、</span>
+              <div>
+                <span class="kun-item__kanji" lang="ja">努力の精神を養うこと</span>
+                <span class="kun-item__romaji">Hitotsu, doryoku no seishin wo yashinau koto.</span>
+              </div>
+              <div class="kun-item__english-col">
+                <p class="kun-item__en">Endeavor.</p>
+                <p class="kun-item__note">
+                  Consistent effort outlasts bursts of enthusiasm. Showing up on a cold January
+                  morning for forty-five minutes carries more weight than one dramatic weekend seminar.
+                </p>
+              </div>
+            </li>
+
+            <li class="kun-item">
+              <span class="kun-item__jp-prefix" lang="ja">一、</span>
+              <div>
+                <span class="kun-item__kanji" lang="ja">礼儀を重んずること</span>
+                <span class="kun-item__romaji">Hitotsu, reigi wo omonzuru koto.</span>
+              </div>
+              <div class="kun-item__english-col">
+                <p class="kun-item__en">Respect others.</p>
+                <p class="kun-item__note">
+                  The bow begins and ends every exchange not out of hierarchy, but gratitude for a
+                  partner willing to train seriously with you without causing harm.
+                </p>
+              </div>
+            </li>
+
+            <li class="kun-item">
+              <span class="kun-item__jp-prefix" lang="ja">一、</span>
+              <div>
+                <span class="kun-item__kanji" lang="ja">血気の勇を戒むること</span>
+                <span class="kun-item__romaji">Hitotsu, kekki no yū wo imashimuru koto.</span>
+              </div>
+              <div class="kun-item__english-col">
+                <p class="kun-item__en">Refrain from violent behavior.</p>
+                <p class="kun-item__note">
+                  True confidence lowers your shoulders and quietens the room. Everything practiced
+                  inside these cedar walls exists so you never feel compelled to prove anything outside them.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 Membership & Tuition -->
+    <section class="section section--alt" id="membership">
+      <div class="container">
+        <div class="membership-grid">
+          <div class="membership-intro reveal">
+            <div class="section-rail">
+              <span>07</span>
+              <span class="section-rail__rule"></span>
+              <span class="section-rail__jp">入会 — Tuition</span>
+            </div>
+            <h2>Plain dues,<br />no locked terms.</h2>
+            <p>
+              We do not run annual auto-renewal contracts, seasonal flash sales, or cancellation
+              fees. Students pay month-to-month in cash envelope or bank transfer, and visiting
+              karateka from any legitimate lineage are always welcome to share the floor.
+            </p>
+            <button type="button" class="btn btn--primary" data-open-modal="true">
+              Book a free trial session
+            </button>
+          </div>
+
+          <div class="reveal">
+            <div class="dues-table">
+              <div class="dues-row">
+                <div>
+                  <h3>Regular Adult Practice</h3>
+                  <p>Unlimited access to dawn, evening, kata, and kumite sessions. No initiation surcharge.</p>
+                </div>
+                <div class="dues-price">
+                  <div class="dues-price__amount">¥14,000</div>
+                  <div class="dues-price__unit">per month</div>
+                </div>
+              </div>
+
+              <div class="dues-row">
+                <div>
+                  <h3>Youth Division (Ages 7–15)</h3>
+                  <p>Tuesday and Thursday afternoon classes focused on posture, balance, and quiet courtesy.</p>
+                </div>
+                <div class="dues-price">
+                  <div class="dues-price__amount">¥9,000</div>
+                  <div class="dues-price__unit">per month</div>
+                </div>
+              </div>
+
+              <div class="dues-row">
+                <div>
+                  <h3>Visiting Practitioner</h3>
+                  <p>Single drop-in practice for travelers holding rank or active membership at another dōjō.</p>
+                </div>
+                <div class="dues-price">
+                  <div class="dues-price__amount">¥2,500</div>
+                  <div class="dues-price__unit">per session</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="etiquette-notes">
+              <div>
+                <h4>First Visit</h4>
+                <p>Plain loose athletic clothing is fine before purchasing a heavyweight cotton dogi. Remove rings, watches, and earrings.</p>
+              </div>
+              <div>
+                <h4>Uniform Note</h4>
+                <p>All ranks wear unbleached or crisp white canvas cotton without flashy patches. Fold left side over right at all times.</p>
+              </div>
+              <div>
+                <h4>Footwear &amp; Silence</h4>
+                <p>Place shoes neatly in the genkan rack facing outward. Phones stay silent inside your bag before crossing the threshold.</p>
+              </div>
+              <div>
+                <h4>Language</h4>
+                <p>Core commands use Japanese terms; detailed corrections are given in both Japanese and clear conversational English.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer / Colophon -->
+  <footer class="site-footer" id="visit">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="section-rail section-rail--dark">
+            <span>Visit</span>
+            <span class="section-rail__rule"></span>
+            <span class="section-rail__jp">松陽館道場</span>
+          </div>
+          <h2>Step onto the wood once.</h2>
+          <p>
+            Words only explain so much about a room. Come early, watch a full morning session from
+            the veranda bench, or borrow spare space at the back row and judge the work for yourself.
+          </p>
+          <button type="button" class="btn btn--light" data-open-modal="true">
+            Request a trial practice
+          </button>
+        </div>
+
+        <div class="footer-details">
+          <div>
+            <h3>Location</h3>
+            <p>
+              184 Teramachi-dōri, Nakagyo-ku<br />
+              Kyoto 604-8091, Japan<br />
+              6 min walk · Karasuma Oike (Exit 2)
+            </p>
+          </div>
+          <div>
+            <h3>Correspondence</h3>
+            <a href="mailto:keiko@shoyokan-dojo.jp">keiko@shoyokan-dojo.jp</a>
+            <p style="margin-top:0.35rem;">+81 (0)75-555-0194</p>
+            <p style="font-size:0.8rem; opacity:0.68; margin-top:0.3rem;">Answered before noon &amp; after 21:00 JST</p>
+          </div>
+          <div>
+            <h3>Open Floor</h3>
+            <p>
+              Mon / Wed / Fri · 06:15 – 08:15<br />
+              Mon / Tue / Thu · 16:30 – 20:45<br />
+              Sat · 10:15 – 12:15
+            </p>
+          </div>
+          <div>
+            <h3>Lineage</h3>
+            <p>
+              Traditional Shōtōkan-Ryū<br />
+              Classical Shuri-te &amp; Tomari-te Kata<br />
+              Founded in Kyoto, 1974
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-bottom__brand">
+          <span class="hanko hanko--sm hanko--solid" aria-hidden="true">松</span>
+          <span>Shōyōkan Dōjō · 1974–2026</span>
+        </div>
+        <span>Bare feet · Quiet floor · Honest practice</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Trial Session Modal Drawer -->
+  <div
+    class="modal-backdrop"
+    id="trialModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+    aria-hidden="true"
+  >
+    <div class="modal-sheet">
+      <div class="modal-sheet__head">
+        <div>
+          <span class="section-rail" style="font-size:0.66rem;">Observation / First Keiko</span>
+          <h2 id="modalTitle">Request a trial session</h2>
+        </div>
+        <button type="button" class="modal-close" id="modalCloseBtn">Close [Esc]</button>
+      </div>
+
+      <form class="trial-form" id="trialForm" novalidate>
+        <div class="field">
+          <label for="trialName">Full Name</label>
+          <input id="trialName" name="name" type="text" autocomplete="name" placeholder="e.g. Rohan Mehta" required />
+          <span class="field-error" id="errName"></span>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="trialEmail">Email</label>
+            <input id="trialEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+            <span class="field-error" id="errEmail"></span>
+          </div>
+          <div class="field">
+            <label for="trialExp">Experience</label>
+            <select id="trialExp" name="experience">
+              <option value="Complete beginner">Complete beginner</option>
+              <option value="Returning practitioner (kyū)">Returning (kyū rank)</option>
+              <option value="Black belt / Dan holder">Black belt (dan rank)</option>
+              <option value="Observing from veranda only">Observe only</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="trialSession">Preferred Session</label>
+          <select id="trialSession" name="session">
+            <option value="Monday 06:30 — Dawn Kihon &amp; Heian">Monday 06:30 — Dawn Kihon &amp; Heian</option>
+            <option value="Monday 18:30 — Adult Foundations">Monday 18:30 — Adult Foundations</option>
+            <option value="Tuesday 16:45 — Youth Division">Tuesday 16:45 — Youth Division</option>
+            <option value="Tuesday 19:00 — Kumite &amp; Ma-ai Timing">Tuesday 19:00 — Kumite &amp; Ma-ai Timing</option>
+            <option value="Wednesday 06:30 — Dawn Classical Kata">Wednesday 06:30 — Dawn Classical Kata</option>
+            <option value="Thursday 16:45 — Youth Division">Thursday 16:45 — Youth Division</option>
+            <option value="Thursday 19:00 — Bunkai &amp; Partner Exchange">Thursday 19:00 — Bunkai &amp; Partner Exchange</option>
+            <option value="Friday 06:30 — Dawn Breath &amp; Open Review">Friday 06:30 — Dawn Breath &amp; Open Review</option>
+            <option value="Saturday 10:30 — Kobudō &amp; Senior Kata">Saturday 10:30 — Kobudō &amp; Senior Kata</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="trialNotes">Mobility Notes or Questions (Optional)</label>
+          <textarea
+            id="trialNotes"
+            name="notes"
+            placeholder="Past knee/shoulder injuries, visiting dates, or prior style studied."
+          ></textarea>
+        </div>
+
+        <p class="form-note">
+          We reply personally before assigning a spot so each class stays within the 18-student floor
+          limit. Your first session is complimentary with no obligation.
+        </p>
+
+        <button type="submit" class="btn btn--primary" style="width:100%; padding-block:1rem;">
+          Submit trial request
+        </button>
+      </form>
+
+      <div class="confirmation-card" id="trialConfirmation" hidden>
+        <span class="hanko hanko--solid" aria-hidden="true">受</span>
+        <h3>Note received for the floor ledger.</h3>
+        <p id="confirmSummary">
+          Thank you. Please arrive fifteen minutes early through the cedar gate on Teramachi-dōri.
+        </p>
+        <dl class="receipt-meta">
+          <div>
+            <dt>Reference</dt>
+            <dd class="mono" id="receiptRef">SYK-2026-0412</dd>
+          </div>
+          <div>
+            <dt>Session</dt>
+            <dd id="receiptSession">Monday 06:30</dd>
+          </div>
+          <div>
+            <dt>Status</dt>
+            <dd>Preview request saved locally</dd>
+          </div>
+          <div>
+            <dt>Attire</dt>
+            <dd>Loose white shirt or dogi</dd>
+          </div>
+        </dl>
+        <div class="confirmation-actions">
+          <button type="button" class="btn btn--outline" id="copyRefBtn">Copy reference</button>
+          <button type="button" class="btn btn--primary" id="doneModalBtn">Return to dōjō</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
